@@ -1,0 +1,51 @@
+customer_id,customer_name,city,membership_tier,signup_date
+CUST-101,Ananya Kapoor,Hyderabad,Platinum,2025-03-17
+CUST-102,Anika Mehta,Delhi NCR,Bronze,2025-09-03
+CUST-103,Amit Sharma,Hyderabad,Bronze,2025-02-10
+CUST-104,Angel Yadav,Delhi NCR,Platinum,2025-03-01
+CUST-105,Aditya Rao,Hyderabad,Silver,2025-03-18
+CUST-106,Ananya Sharma,Pune,Gold,2025-09-22
+CUST-107,  arjun  YADAV ,Bengaluru,Silver,2025-04-14
+CUST-108,Reyansh Bansal,Mumbai,Bronze,2025-11-24
+CUST-109,Ayaan Tiwari,Pune,Gold,2025-05-21
+CUST-110,Angel Malhotra,Hyderabad,Bronze,2025-06-02
+CUST-111,Arjun Yadav,Hyderabad,Bronze,2025-04-14
+CUST-112,Rohan Joshi,Pune,Silver,2025-12-10
+CUST-113,Saanvi Tiwari,Mumbai,Bronze,2025-06-23
+CUST-114,  aditya  CHOPRA ,Bengaluru,Bronze,2025-04-24
+CUST-115,Vihaan Deshmukh,Delhi NCR,Gold,2025-09-08
+CUST-116,Sai Nair,Pune,Bronze,2025-04-14
+CUST-117,Rahul Nair,Bengaluru,Platinum,2025-09-02
+CUST-118,Neha Deshmukh,Pune,Gold,2025-02-16
+CUST-119,Vihaan Bansal,Mumbai,Silver,2025-05-30
+CUST-120,Pooja Kapoor,Delhi NCR,Silver,2025-04-05
+CUST-121,  arjun  IYER ,Delhi NCR,Bronze,2025-11-02
+CUST-122,Karan Chopra,Mumbai,Silver,2025-05-23
+CUST-123,Angel Desai,Pune,Silver,2025-06-30
+CUST-124,Amit Tiwari,Delhi NCR,Bronze,2025-02-10
+CUST-125,Rahul Desai,Hyderabad,Bronze,2025-06-16
+CUST-126,Ishaan Deshmukh,Mumbai,Silver,2025-07-16
+CUST-127,Arjun Chopra,Delhi NCR,Silver,2025-03-29
+CUST-128,  saanvi  SINGH ,Pune,Bronze,2025-07-10
+CUST-129,Diya Sharma,Mumbai,Gold,2025-07-05
+CUST-130,Neha Rao,Mumbai,Gold,2025-07-13
+CUST-131,Sneha Patel,Pune,Silver,2025-03-21
+CUST-132,Sneha Reddy,Mumbai,Silver,2025-09-02
+CUST-133,Navya Verma,Mumbai,Silver,2025-07-28
+CUST-134,Vikram Sharma,Hyderabad,Gold,2025-07-28
+CUST-135,  reyansh  DESAI ,Delhi NCR,Gold,2025-01-26
+CUST-136,Ananya Joshi,Bengaluru,Gold,2025-11-03
+CUST-137,Anika Nair,Bengaluru,Platinum,2025-05-03
+CUST-138,Vivaan Patel,Mumbai,Bronze,2025-04-26
+CUST-139,Sai Rao,Bengaluru,Bronze,2025-03-21
+CUST-140,Kabir Deshmukh,Mumbai,Bronze,2025-04-10
+CUST-141,Krishna Iyer,Delhi NCR,Silver,2025-09-05
+CUST-142,  arjun  KAPOOR ,Mumbai,Bronze,2025-05-16
+CUST-143,Vihaan Patel,Hyderabad,Gold,2025-04-30
+CUST-144,Rohan Nair,Mumbai,Bronze,2025-05-04
+CUST-145,Kabir Bansal,Mumbai,Bronze,2025-01-21
+CUST-146,Myra Deshmukh,Hyderabad,Gold,2025-01-28
+CUST-147,Angel Iyer,Delhi NCR,Silver,2025-07-05
+CUST-148,Kabir Reddy,Delhi NCR,Gold,2025-05-15
+CUST-149,  ananya  VERMA ,Delhi NCR,Silver,2025-03-20
+CUST-150,Navya Bansal,Delhi NCR,Gold,2025-02-15

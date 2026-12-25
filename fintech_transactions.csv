@@ -1,0 +1,305 @@
+tx_id,customer_id,tx_date,merchant_name,category,payment_mode,amount_inr,cashback_inr,tx_status
+TX-5001,CUST-133,2026-09-08,Swiggy,Food & Dining,Credit Card,1625.22,81.26,Success
+TX-5002,CUST-147,2026-11-24,IndiGo Airlines,Travel & Commute,UPI,6703.46,67.03,Success
+TX-5003,CUST-124,2026-11-24,Uber India,Travel & Commute,UPI,4299.41,42.99,Success
+TX-5004,CUST-140,2026-07-10,Swiggy,Food & Dining,NetBanking,1605.07,16.05,Success
+TX-5005,CUST-105,2026-02-22,Myntra,Shopping,UPI,6118.77,61.19,Success
+TX-5006,CUST-115,2026-04-08,Zomato,Food & Dining,Debit Card,512.9,5.13,Success
+TX-5007,CUST-133,2026-08-20,Amazon India,Shopping,NetBanking,480.93,4.81,Success
+TX-5008,CUST-116,2026-08-11,Apollo Pharmacy,Health & Wellness,UPI,4239.69,42.4,Success
+TX-5009,CUST-106,2026-06-04,Amazon India,Shopping,Credit Card,8305.39,415.27,Success
+TX-5010,CUST-101,2026-02-14,Netflix,Bills & Subscriptions,UPI,3751.21,37.51,Success
+TX-5011,CUST-130,2026-05-14,Netflix,Bills & Subscriptions,Credit Card,4474.17,223.71,Success
+TX-5012,CUST-143,2026-02-07,IndiGo Airlines,Travel & Commute,Credit Card,7883.74,394.19,Success
+TX-5013,CUST-144,2026-03-08,Airtel Postpaid,Bills & Subscriptions,UPI,4270.79,42.71,Success
+TX-5014,CUST-109,2026-07-15,MakeMyTrip,Travel & Commute,UPI,915.33,9.15,Success
+TX-5015,CUST-142,2026-03-11,Netflix,Bills & Subscriptions,Credit Card,1982.44,99.12,Success
+TX-5016,CUST-139,2026-09-02,Tata Power,Bills & Subscriptions,Debit Card,1755.88,17.56,Success
+TX-5017,CUST-142,2026-05-02,MakeMyTrip,Travel & Commute,Credit Card,5562.12,278.11,Success
+TX-5018,CUST-106,2026-03-08,Tata Power,Bills & Subscriptions,Credit Card,984.88,49.24,Success
+TX-5019,CUST-115,2026-10-30,Myntra,Shopping,Credit Card,13734.66,686.73,Success
+TX-5020,CUST-131,2026-07-27,Flipkart,Shopping,NetBanking,9290.23,92.9,Success
+TX-5021,CUST-103,2026-06-03,Swiggy,Food & Dining,Debit Card,2196.73,21.97,Success
+TX-5022,CUST-127,2026-03-07,IndiGo Airlines,Travel & Commute,Credit Card,1454.77,72.74,Success
+TX-5023,CUST-129,2026-02-19,Swiggy,Food & Dining,Debit Card,1241.22,12.41,Success
+TX-5024,CUST-132,2026-01-20,Airtel Postpaid,Bills & Subscriptions,Debit Card,3302.81,33.03,Success
+TX-5025,CUST-129,2026-05-14,Uber India,Travel & Commute,Credit Card,6795.89,339.79,Success
+TX-5026,CUST-133,2026-08-04,Cult.fit,Health & Wellness,Credit Card,4419.23,220.96,Success
+TX-5027,CUST-101,2026-04-06,Apollo Pharmacy,Health & Wellness,Credit Card,3914.09,195.7,Success
+TX-5028,CUST-132,2026-02-27,MakeMyTrip,Travel & Commute,UPI,4336.25,43.36,Success
+TX-5029,CUST-145,2026-06-28,IndiGo Airlines,Travel & Commute,UPI,1129.45,11.29,Success
+TX-5030,CUST-141,2026-10-12,Uber India,Travel & Commute,NetBanking,1092.38,10.92,Success
+TX-5031,CUST-127,2026-09-21,Starbucks,Food & Dining,NetBanking,2140.98,21.41,Success
+TX-5032,CUST-104,2026-09-21,Swiggy,Food & Dining,Credit Card,2070.76,103.54,Success
+TX-5033,CUST-123,2026-10-30,Airtel Postpaid,Bills & Subscriptions,UPI,1633.58,16.34,Success
+TX-5034,CUST-137,2026-10-21,Netflix,Bills & Subscriptions,Credit Card,1710.34,0.0,Failed
+TX-5035,CUST-121,2026-08-04,Netflix,Bills & Subscriptions,Debit Card,3261.19,32.61,Success
+TX-5036,CUST-124,2026-11-25,Apollo Pharmacy,Health & Wellness,Credit Card,2628.79,131.44,Success
+TX-5037,CUST-127,2026-08-01,Netflix,Bills & Subscriptions,UPI,3497.24,34.97,Success
+TX-5038,CUST-143,2026-06-25,Uber India,Travel & Commute,UPI,4364.89,43.65,Success
+TX-5039,CUST-113,2026-05-14,Uber India,Travel & Commute,Credit Card,619.98,31.0,Success
+TX-5040,CUST-129,2026-03-04,Myntra,Shopping,UPI,7432.71,74.33,Success
+TX-5041,CUST-135,2026-09-09,MakeMyTrip,Travel & Commute,NetBanking,1127.85,11.28,Success
+TX-5042,CUST-142,2026-07-20,MakeMyTrip,Travel & Commute,Credit Card,2167.19,108.36,Success
+TX-5043,CUST-139,2026-05-25,Cult.fit,Health & Wellness,UPI,4297.6,42.98,Success
+TX-5044,CUST-149,2026-05-11,Starbucks,Food & Dining,Credit Card,975.38,48.77,Success
+TX-5045,CUST-106,2026-08-12,Starbucks,Food & Dining,Debit Card,1241.98,12.42,Success
+TX-5046,CUST-124,2026-02-15,IndiGo Airlines,Travel & Commute,UPI,2220.1,22.2,Success
+TX-5047,CUST-130,2026-01-19,Apollo Pharmacy,Health & Wellness,NetBanking,1663.19,0.0,Refunded
+TX-5048,CUST-103,2026-11-29,Uber India,Travel & Commute,Debit Card,8259.5,82.59,Success
+TX-5049,CUST-102,2026-02-23,Starbucks,Food & Dining,UPI,1391.53,13.92,Success
+TX-5050,CUST-129,2026-11-12,Starbucks,Food & Dining,UPI,1018.17,10.18,Success
+TX-5051,CUST-105,2026-01-14,IndiGo Airlines,Travel & Commute,NetBanking,2682.77,26.83,Success
+TX-5052,CUST-108,2026-09-16,Tata Power,Bills & Subscriptions,NetBanking,1464.25,14.64,Success
+TX-5053,CUST-126,2026-05-10,Swiggy,Food & Dining,Debit Card,2106.19,21.06,Success
+TX-5054,CUST-121,2026-10-05,Zomato,Food & Dining,UPI,477.49,4.77,Success
+TX-5055,CUST-133,2026-10-03,Myntra,Shopping,NetBanking,1436.42,14.36,Success
+TX-5056,CUST-121,2026-08-16,Uber India,Travel & Commute,Credit Card,4936.65,246.83,Success
+TX-5057,CUST-142,2026-01-12,IndiGo Airlines,Travel & Commute,Debit Card,2927.23,29.27,Success
+TX-5058,CUST-138,2026-01-12,Starbucks,Food & Dining,UPI,1116.94,11.17,Success
+TX-5059,CUST-141,2026-01-28,Tata Power,Bills & Subscriptions,Credit Card,1891.13,0.0,Refunded
+TX-5060,CUST-118,2026-08-02,Myntra,Shopping,Debit Card,8851.94,88.52,Success
+TX-5061,CUST-139,2026-06-23,Uber India,Travel & Commute,UPI,7654.38,76.54,Success
+TX-5062,CUST-117,2026-03-23,Swiggy,Food & Dining,UPI,1371.0,13.71,Success
+TX-5063,CUST-131,2026-06-04,Zomato,Food & Dining,Credit Card,1846.39,92.32,Success
+TX-5064,CUST-111,2026-10-03,Swiggy,Food & Dining,Credit Card,1904.32,95.22,Success
+TX-5065,CUST-129,2026-10-07,Uber India,Travel & Commute,Credit Card,6907.87,345.39,Success
+TX-5066,CUST-101,2026-07-04,Netflix,Bills & Subscriptions,UPI,1116.15,11.16,Success
+TX-5067,CUST-114,2026-05-14,MakeMyTrip,Travel & Commute,UPI,9167.85,0.0,Refunded
+TX-5068,CUST-113,2026-10-05,Cult.fit,Health & Wellness,UPI,3828.07,0.0,Failed
+TX-5069,CUST-115,2026-10-03,MakeMyTrip,Travel & Commute,NetBanking,414.11,4.14,Success
+TX-5070,CUST-141,2026-10-27,Apollo Pharmacy,Health & Wellness,Debit Card,3166.39,31.66,Success
+TX-5071,CUST-114,2026-05-12,Uber India,Travel & Commute,UPI,2707.24,27.07,Success
+TX-5072,CUST-114,2026-12-02,Airtel Postpaid,Bills & Subscriptions,Debit Card,825.64,8.26,Success
+TX-5073,CUST-126,2026-08-17,Tata Power,Bills & Subscriptions,UPI,3243.19,32.43,Success
+TX-5074,CUST-145,2026-02-11,Myntra,Shopping,Credit Card,546.35,27.32,Success
+TX-5075,CUST-124,2026-06-20,Swiggy,Food & Dining,UPI,917.44,9.17,Success
+TX-5076,CUST-111,2026-09-08,Zomato,Food & Dining,Debit Card,1848.12,18.48,Success
+TX-5077,CUST-118,2026-01-15,Airtel Postpaid,Bills & Subscriptions,UPI,3320.08,33.2,Success
+TX-5078,CUST-121,2026-07-24,Uber India,Travel & Commute,Credit Card,4569.15,228.46,Success
+TX-5079,CUST-125,2026-06-30,Starbucks,Food & Dining,NetBanking,677.29,6.77,Success
+TX-5080,CUST-127,2026-08-14,Tata Power,Bills & Subscriptions,UPI,3067.79,30.68,Success
+TX-5081,CUST-132,2026-05-12,Uber India,Travel & Commute,UPI,3795.83,37.96,Success
+TX-5082,CUST-116,2026-06-16,Airtel Postpaid,Bills & Subscriptions,UPI,747.32,7.47,Success
+TX-5083,CUST-133,2026-08-20,Zomato,Food & Dining,UPI,1948.98,19.49,Success
+TX-5084,CUST-143,2026-03-28,Tata Power,Bills & Subscriptions,UPI,1893.19,18.93,Success
+TX-5085,CUST-115,2026-07-19,IndiGo Airlines,Travel & Commute,Credit Card,3544.44,177.22,Success
+TX-5086,CUST-124,2026-04-04,IndiGo Airlines,Travel & Commute,Credit Card,6673.14,333.66,Success
+TX-5087,CUST-121,2026-03-05,MakeMyTrip,Travel & Commute,UPI,288.4,2.88,Success
+TX-5088,CUST-107,2026-04-19,Tata Power,Bills & Subscriptions,UPI,476.78,4.77,Success
+TX-5089,CUST-132,2026-01-16,Tata Power,Bills & Subscriptions,Credit Card,4431.76,221.59,Success
+TX-5090,CUST-127,2026-07-27,Amazon India,Shopping,Credit Card,14377.01,0.0,Refunded
+TX-5091,CUST-110,2026-09-04,Tata Power,Bills & Subscriptions,Debit Card,1798.05,17.98,Success
+TX-5092,CUST-122,2026-11-05,Flipkart,Shopping,NetBanking,1740.62,17.41,Success
+TX-5093,CUST-126,2026-03-07,Myntra,Shopping,Credit Card,6959.55,347.98,Success
+TX-5094,CUST-115,2026-04-14,Myntra,Shopping,UPI,611.81,6.12,Success
+TX-5095,CUST-103,2026-08-27,Cult.fit,Health & Wellness,UPI,2999.75,30.0,Success
+TX-5096,CUST-122,2026-09-22,Zomato,Food & Dining,Credit Card,382.9,19.14,Success
+TX-5097,CUST-125,2026-06-24,IndiGo Airlines,Travel & Commute,Credit Card,8347.83,417.39,Success
+TX-5098,CUST-124,2026-06-10,Starbucks,Food & Dining,Debit Card,971.09,9.71,Success
+TX-5099,CUST-136,2026-03-19,Flipkart,Shopping,UPI,2108.06,21.08,Success
+TX-5100,CUST-114,2026-05-02,Zomato,Food & Dining,UPI,387.23,3.87,Success
+TX-5101,CUST-143,2026-10-15,Starbucks,Food & Dining,UPI,522.18,5.22,Success
+TX-5102,CUST-117,2026-07-24,Airtel Postpaid,Bills & Subscriptions,UPI,3521.14,35.21,Success
+TX-5103,CUST-143,2026-01-17,Starbucks,Food & Dining,UPI,496.4,0.0,Refunded
+TX-5104,CUST-137,2026-04-23,Airtel Postpaid,Bills & Subscriptions,UPI,2837.55,0.0,Failed
+TX-5105,CUST-113,2026-09-13,Uber India,Travel & Commute,Credit Card,4101.58,205.08,Success
+TX-5106,CUST-125,2026-09-07,Starbucks,Food & Dining,UPI,1566.58,15.67,Success
+TX-5107,CUST-106,2026-10-26,Netflix,Bills & Subscriptions,UPI,2257.9,0.0,Failed
+TX-5108,CUST-111,2026-10-26,Starbucks,Food & Dining,UPI,2190.9,0.0,Failed
+TX-5109,CUST-139,2026-02-04,Amazon India,Shopping,Debit Card,1218.28,0.0,Refunded
+TX-5110,CUST-127,2026-10-05,Flipkart,Shopping,Credit Card,2756.07,0.0,Refunded
+TX-5111,CUST-106,2026-07-25,Apollo Pharmacy,Health & Wellness,UPI,2007.11,0.0,Failed
+TX-5112,CUST-130,2026-11-21,Airtel Postpaid,Bills & Subscriptions,Credit Card,2574.84,128.74,Success
+TX-5113,CUST-131,2026-08-08,Myntra,Shopping,UPI,11365.66,113.66,Success
+TX-5114,CUST-116,2026-04-23,Tata Power,Bills & Subscriptions,UPI,1409.01,14.09,Success
+TX-5115,CUST-111,2026-04-16,Netflix,Bills & Subscriptions,Credit Card,1926.06,96.3,Success
+TX-5116,CUST-102,2026-07-31,Airtel Postpaid,Bills & Subscriptions,Credit Card,811.47,40.57,Success
+TX-5117,CUST-130,2026-04-08,Swiggy,Food & Dining,Credit Card,267.03,13.35,Success
+TX-5118,CUST-112,2026-05-06,Cult.fit,Health & Wellness,UPI,1931.72,19.32,Success
+TX-5119,CUST-138,2026-02-17,Airtel Postpaid,Bills & Subscriptions,Debit Card,3732.94,37.33,Success
+TX-5120,CUST-140,2026-05-18,Flipkart,Shopping,Debit Card,3465.45,34.65,Success
+TX-5121,CUST-131,2026-11-28,Tata Power,Bills & Subscriptions,UPI,2720.8,27.21,Success
+TX-5122,CUST-137,2026-02-16,Amazon India,Shopping,UPI,11661.11,0.0,Failed
+TX-5123,CUST-116,2026-06-24,Swiggy,Food & Dining,Debit Card,793.97,7.94,Success
+TX-5124,CUST-135,2026-07-13,Myntra,Shopping,NetBanking,4600.72,46.01,Success
+TX-5125,CUST-130,2026-10-15,Starbucks,Food & Dining,NetBanking,195.7,1.96,Success
+TX-5126,CUST-134,2026-01-24,Netflix,Bills & Subscriptions,NetBanking,3922.19,39.22,Success
+TX-5127,CUST-102,2026-06-13,Swiggy,Food & Dining,UPI,1504.85,15.05,Success
+TX-5128,CUST-141,2026-11-07,Tata Power,Bills & Subscriptions,Credit Card,3680.58,184.03,Success
+TX-5129,CUST-133,2026-09-30,Amazon India,Shopping,Debit Card,11665.03,116.65,Success
+TX-5130,CUST-117,2026-11-24,Apollo Pharmacy,Health & Wellness,Debit Card,1053.38,10.53,Success
+TX-5131,CUST-128,2026-05-20,Cult.fit,Health & Wellness,Credit Card,2135.17,0.0,Refunded
+TX-5132,CUST-132,2026-11-17,IndiGo Airlines,Travel & Commute,Credit Card,5292.22,264.61,Success
+TX-5133,CUST-128,2026-07-01,Netflix,Bills & Subscriptions,NetBanking,3197.02,31.97,Success
+TX-5134,CUST-136,2026-02-01,Starbucks,Food & Dining,UPI,473.9,0.0,Failed
+TX-5135,CUST-124,2026-02-05,Flipkart,Shopping,Debit Card,3855.8,38.56,Success
+TX-5136,CUST-137,2026-07-10,IndiGo Airlines,Travel & Commute,UPI,3504.56,35.05,Success
+TX-5137,CUST-125,2026-07-24,Flipkart,Shopping,Credit Card,1578.38,78.92,Success
+TX-5138,CUST-111,2026-09-28,Netflix,Bills & Subscriptions,UPI,1869.53,18.7,Success
+TX-5139,CUST-132,2026-02-03,IndiGo Airlines,Travel & Commute,UPI,7999.33,79.99,Success
+TX-5140,CUST-120,2026-11-10,Cult.fit,Health & Wellness,UPI,1828.53,18.29,Success
+TX-5141,CUST-138,2026-05-22,Myntra,Shopping,Credit Card,2404.37,120.22,Success
+TX-5142,CUST-101,2026-12-10,Apollo Pharmacy,Health & Wellness,Credit Card,304.72,15.24,Success
+TX-5143,CUST-124,2026-06-09,Netflix,Bills & Subscriptions,UPI,3723.8,0.0,Refunded
+TX-5144,CUST-141,2026-07-28,Starbucks,Food & Dining,Debit Card,653.22,6.53,Success
+TX-5145,CUST-134,2026-04-25,Cult.fit,Health & Wellness,UPI,997.29,0.0,Failed
+TX-5146,CUST-111,2026-07-20,Apollo Pharmacy,Health & Wellness,UPI,4205.88,42.06,Success
+TX-5147,CUST-136,2026-12-06,Amazon India,Shopping,UPI,489.29,4.89,Success
+TX-5148,CUST-144,2026-06-01,MakeMyTrip,Travel & Commute,Credit Card,5964.89,298.24,Success
+TX-5149,CUST-144,2026-05-12,Tata Power,Bills & Subscriptions,UPI,3089.37,30.89,Success
+TX-5150,CUST-113,2026-10-04,Uber India,Travel & Commute,Credit Card,4294.05,214.7,Success
+TX-5151,CUST-137,2026-09-10,Zomato,Food & Dining,Credit Card,1925.52,96.28,Success
+TX-5152,CUST-141,2026-08-24,Cult.fit,Health & Wellness,Credit Card,1664.39,83.22,Success
+TX-5153,CUST-104,2026-01-18,Swiggy,Food & Dining,Credit Card,2112.51,105.63,Success
+TX-5154,CUST-105,2026-09-30,Netflix,Bills & Subscriptions,NetBanking,4053.11,40.53,Success
+TX-5155,CUST-132,2026-08-09,Flipkart,Shopping,Debit Card,12298.63,122.99,Success
+TX-5156,CUST-142,2026-07-25,Starbucks,Food & Dining,UPI,956.9,9.57,Success
+TX-5157,CUST-128,2026-11-09,Amazon India,Shopping,Credit Card,9630.42,481.52,Success
+TX-5158,CUST-133,2026-09-01,MakeMyTrip,Travel & Commute,UPI,5334.02,53.34,Success
+TX-5159,CUST-143,2026-06-20,Airtel Postpaid,Bills & Subscriptions,UPI,4320.52,43.21,Success
+TX-5160,CUST-124,2026-04-16,Airtel Postpaid,Bills & Subscriptions,Debit Card,1453.03,14.53,Success
+TX-5161,CUST-150,2026-07-25,Airtel Postpaid,Bills & Subscriptions,Credit Card,1119.24,0.0,Refunded
+TX-5162,CUST-106,2026-11-08,IndiGo Airlines,Travel & Commute,UPI,3317.77,0.0,Failed
+TX-5163,CUST-132,2026-07-06,Cult.fit,Health & Wellness,Debit Card,1036.63,10.37,Success
+TX-5164,CUST-133,2026-03-11,Swiggy,Food & Dining,Credit Card,702.4,35.12,Success
+TX-5165,CUST-121,2026-11-26,Swiggy,Food & Dining,Credit Card,498.13,24.91,Success
+TX-5166,CUST-118,2026-03-12,Netflix,Bills & Subscriptions,NetBanking,1214.03,0.0,Failed
+TX-5167,CUST-134,2026-03-21,Zomato,Food & Dining,Credit Card,448.31,22.42,Success
+TX-5168,CUST-111,2026-07-28,Flipkart,Shopping,Debit Card,2804.22,28.04,Success
+TX-5169,CUST-126,2026-04-17,Amazon India,Shopping,UPI,6390.32,63.9,Success
+TX-5170,CUST-125,2026-03-12,IndiGo Airlines,Travel & Commute,Credit Card,2234.74,111.74,Success
+TX-5171,CUST-139,2026-11-21,Zomato,Food & Dining,Credit Card,1287.14,64.36,Success
+TX-5172,CUST-131,2026-01-14,Uber India,Travel & Commute,UPI,2456.66,24.57,Success
+TX-5173,CUST-114,2026-11-29,MakeMyTrip,Travel & Commute,Credit Card,2361.3,118.07,Success
+TX-5174,CUST-104,2026-06-12,Uber India,Travel & Commute,UPI,6736.03,67.36,Success
+TX-5175,CUST-138,2026-04-09,MakeMyTrip,Travel & Commute,Debit Card,4479.76,44.8,Success
+TX-5176,CUST-114,2026-07-15,Myntra,Shopping,UPI,9040.32,90.4,Success
+TX-5177,CUST-109,2026-06-20,Swiggy,Food & Dining,Credit Card,1607.53,80.38,Success
+TX-5178,CUST-146,2026-06-24,Airtel Postpaid,Bills & Subscriptions,Credit Card,2496.45,0.0,Failed
+TX-5179,CUST-128,2026-08-14,IndiGo Airlines,Travel & Commute,Credit Card,6214.66,0.0,Failed
+TX-5180,CUST-104,2026-05-13,Uber India,Travel & Commute,Credit Card,3516.34,175.82,Success
+TX-5181,CUST-140,2026-09-22,Tata Power,Bills & Subscriptions,Credit Card,3735.43,186.77,Success
+TX-5182,CUST-142,2026-08-15,Uber India,Travel & Commute,UPI,1628.92,16.29,Success
+TX-5183,CUST-103,2026-07-14,Amazon India,Shopping,UPI,11577.99,0.0,Refunded
+TX-5184,CUST-125,2026-06-20,Amazon India,Shopping,UPI,12832.8,128.33,Success
+TX-5185,CUST-109,2026-09-16,Amazon India,Shopping,UPI,4085.78,40.86,Success
+TX-5186,CUST-124,2026-05-31,Uber India,Travel & Commute,UPI,621.35,6.21,Success
+TX-5187,CUST-108,2026-10-12,MakeMyTrip,Travel & Commute,UPI,7432.3,74.32,Success
+TX-5188,CUST-115,2026-12-04,Cult.fit,Health & Wellness,UPI,3804.57,0.0,Refunded
+TX-5189,CUST-118,2026-09-04,Flipkart,Shopping,UPI,517.99,0.0,Failed
+TX-5190,CUST-143,2026-11-29,IndiGo Airlines,Travel & Commute,Credit Card,3026.68,151.33,Success
+TX-5191,CUST-137,2026-05-15,Amazon India,Shopping,UPI,10278.52,102.79,Success
+TX-5192,CUST-117,2026-04-22,Amazon India,Shopping,Credit Card,7795.27,0.0,Refunded
+TX-5193,CUST-114,2026-10-27,Apollo Pharmacy,Health & Wellness,UPI,512.45,5.12,Success
+TX-5194,CUST-128,2026-01-17,IndiGo Airlines,Travel & Commute,Credit Card,8138.32,406.92,Success
+TX-5195,CUST-103,2026-08-19,IndiGo Airlines,Travel & Commute,Credit Card,4281.73,214.09,Success
+TX-5196,CUST-103,2026-04-21,Airtel Postpaid,Bills & Subscriptions,Credit Card,3136.88,0.0,Failed
+TX-5197,CUST-134,2026-03-22,Zomato,Food & Dining,NetBanking,1258.74,12.59,Success
+TX-5198,CUST-139,2026-03-21,Myntra,Shopping,UPI,8796.07,87.96,Success
+TX-5199,CUST-116,2026-05-13,Starbucks,Food & Dining,Credit Card,1486.91,74.35,Success
+TX-5200,CUST-141,2026-05-26,Uber India,Travel & Commute,UPI,4196.7,0.0,Refunded
+TX-5201,CUST-130,2026-12-04,IndiGo Airlines,Travel & Commute,NetBanking,3928.26,39.28,Success
+TX-5202,CUST-130,2026-11-01,Swiggy,Food & Dining,Credit Card,1514.66,75.73,Success
+TX-5203,CUST-120,2026-10-11,Myntra,Shopping,Debit Card,4277.81,42.78,Success
+TX-5204,CUST-141,2026-02-01,Myntra,Shopping,UPI,4731.53,47.32,Success
+TX-5205,CUST-148,2026-02-21,Myntra,Shopping,NetBanking,2519.16,25.19,Success
+TX-5206,CUST-136,2026-07-16,Tata Power,Bills & Subscriptions,Credit Card,2932.92,146.65,Success
+TX-5207,CUST-114,2026-01-21,Starbucks,Food & Dining,Credit Card,253.86,0.0,Failed
+TX-5208,CUST-129,2026-04-21,Amazon India,Shopping,Credit Card,3646.02,0.0,Refunded
+TX-5209,CUST-124,2026-03-26,Myntra,Shopping,Debit Card,10906.25,0.0,Refunded
+TX-5210,CUST-138,2026-01-26,MakeMyTrip,Travel & Commute,UPI,5342.13,53.42,Success
+TX-5211,CUST-137,2026-01-17,Flipkart,Shopping,UPI,2688.3,0.0,Refunded
+TX-5212,CUST-146,2026-05-23,Amazon India,Shopping,NetBanking,4038.94,40.39,Success
+TX-5213,CUST-110,2026-03-13,Myntra,Shopping,Credit Card,13404.37,670.22,Success
+TX-5214,CUST-128,2026-06-27,Uber India,Travel & Commute,Debit Card,2070.26,20.7,Success
+TX-5215,CUST-118,2026-04-23,MakeMyTrip,Travel & Commute,Credit Card,9240.7,462.04,Success
+TX-5216,CUST-144,2026-07-04,Netflix,Bills & Subscriptions,Debit Card,1573.35,15.73,Success
+TX-5217,CUST-126,2026-07-22,Myntra,Shopping,UPI,3915.29,39.15,Success
+TX-5218,CUST-146,2026-07-16,Netflix,Bills & Subscriptions,UPI,239.27,2.39,Success
+TX-5219,CUST-138,2026-05-25,Airtel Postpaid,Bills & Subscriptions,Credit Card,1953.99,97.7,Success
+TX-5220,CUST-145,2026-07-27,Swiggy,Food & Dining,Credit Card,229.2,11.46,Success
+TX-5221,CUST-139,2026-09-07,IndiGo Airlines,Travel & Commute,UPI,2480.2,24.8,Success
+TX-5222,CUST-126,2026-11-24,Starbucks,Food & Dining,UPI,1258.95,12.59,Success
+TX-5223,CUST-113,2026-06-27,Uber India,Travel & Commute,UPI,7433.45,74.33,Success
+TX-5224,CUST-105,2026-05-15,Myntra,Shopping,Credit Card,11307.19,565.36,Success
+TX-5225,CUST-130,2026-03-10,MakeMyTrip,Travel & Commute,Credit Card,2893.6,0.0,Refunded
+TX-5226,CUST-112,2026-02-28,Apollo Pharmacy,Health & Wellness,UPI,1725.86,17.26,Success
+TX-5227,CUST-128,2026-01-01,Airtel Postpaid,Bills & Subscriptions,Credit Card,3808.65,190.43,Success
+TX-5228,CUST-111,2026-06-20,IndiGo Airlines,Travel & Commute,UPI,8108.83,81.09,Success
+TX-5229,CUST-121,2026-05-01,Tata Power,Bills & Subscriptions,UPI,3075.94,30.76,Success
+TX-5230,CUST-126,2026-06-19,Starbucks,Food & Dining,UPI,683.82,6.84,Success
+TX-5231,CUST-121,2026-05-11,Netflix,Bills & Subscriptions,Credit Card,1208.6,0.0,Failed
+TX-5232,CUST-129,2026-11-05,Myntra,Shopping,NetBanking,9623.1,0.0,Failed
+TX-5233,CUST-123,2026-02-04,Netflix,Bills & Subscriptions,Credit Card,3443.18,172.16,Success
+TX-5234,CUST-133,2026-06-29,Airtel Postpaid,Bills & Subscriptions,UPI,1078.65,10.79,Success
+TX-5235,CUST-143,2026-12-04,Starbucks,Food & Dining,Credit Card,582.0,29.1,Success
+TX-5236,CUST-114,2026-05-23,Amazon India,Shopping,NetBanking,4988.03,49.88,Success
+TX-5237,CUST-110,2026-04-23,Apollo Pharmacy,Health & Wellness,NetBanking,978.53,0.0,Failed
+TX-5238,CUST-114,2026-04-29,Flipkart,Shopping,UPI,1338.63,13.39,Success
+TX-5239,CUST-128,2026-06-11,Amazon India,Shopping,UPI,13522.66,0.0,Refunded
+TX-5240,CUST-140,2026-01-02,Swiggy,Food & Dining,Credit Card,2048.05,102.4,Success
+TX-5241,CUST-108,2026-05-10,Airtel Postpaid,Bills & Subscriptions,UPI,1858.0,18.58,Success
+TX-5242,CUST-135,2026-11-30,Amazon India,Shopping,Credit Card,8889.76,444.49,Success
+TX-5243,CUST-149,2026-11-02,Flipkart,Shopping,UPI,13470.51,134.71,Success
+TX-5244,CUST-150,2026-02-26,Amazon India,Shopping,Credit Card,13731.54,686.58,Success
+TX-5245,CUST-127,2026-01-03,Flipkart,Shopping,Credit Card,13258.36,662.92,Success
+TX-5246,CUST-102,2026-06-20,Zomato,Food & Dining,Credit Card,1942.59,97.13,Success
+TX-5247,CUST-124,2026-04-23,Swiggy,Food & Dining,UPI,1493.09,14.93,Success
+TX-5248,CUST-103,2026-09-13,Starbucks,Food & Dining,Debit Card,320.99,3.21,Success
+TX-5249,CUST-107,2026-04-18,Myntra,Shopping,Credit Card,1376.39,68.82,Success
+TX-5250,CUST-147,2026-09-23,Flipkart,Shopping,Credit Card,7910.7,395.54,Success
+TX-5251,CUST-118,2026-07-17,Zomato,Food & Dining,Credit Card,763.31,38.17,Success
+TX-5252,CUST-128,2026-08-17,Flipkart,Shopping,Credit Card,10964.46,0.0,Failed
+TX-5253,CUST-122,2026-07-07,Zomato,Food & Dining,UPI,347.38,3.47,Success
+TX-5254,CUST-129,2026-08-15,Netflix,Bills & Subscriptions,Debit Card,2124.09,21.24,Success
+TX-5255,CUST-109,2026-01-08,MakeMyTrip,Travel & Commute,UPI,4331.54,43.32,Success
+TX-5256,CUST-125,2026-11-20,Starbucks,Food & Dining,Debit Card,530.73,5.31,Success
+TX-5257,CUST-131,2026-11-25,Netflix,Bills & Subscriptions,NetBanking,2166.6,21.67,Success
+TX-5258,CUST-137,2026-07-18,Tata Power,Bills & Subscriptions,UPI,2901.17,29.01,Success
+TX-5259,CUST-137,2026-08-14,Swiggy,Food & Dining,Credit Card,1118.32,55.92,Success
+TX-5260,CUST-118,2026-05-27,Netflix,Bills & Subscriptions,Credit Card,4397.79,219.89,Success
+TX-5261,CUST-131,2026-11-07,Flipkart,Shopping,Credit Card,8525.87,426.29,Success
+TX-5262,CUST-140,2026-05-13,IndiGo Airlines,Travel & Commute,UPI,5781.31,57.81,Success
+TX-5263,CUST-146,2026-08-05,Apollo Pharmacy,Health & Wellness,Debit Card,798.02,7.98,Success
+TX-5264,CUST-119,2026-06-10,Starbucks,Food & Dining,UPI,332.63,3.33,Success
+TX-5265,CUST-111,2026-02-22,IndiGo Airlines,Travel & Commute,UPI,1736.23,17.36,Success
+TX-5266,CUST-120,2026-05-11,Netflix,Bills & Subscriptions,Credit Card,4460.12,223.01,Success
+TX-5267,CUST-133,2026-06-19,Swiggy,Food & Dining,Credit Card,258.11,12.91,Success
+TX-5268,CUST-126,2026-02-21,Swiggy,Food & Dining,Credit Card,345.94,0.0,Failed
+TX-5269,CUST-131,2026-04-23,Myntra,Shopping,UPI,14151.63,141.52,Success
+TX-5270,CUST-110,2026-06-08,Netflix,Bills & Subscriptions,UPI,3902.35,39.02,Success
+TX-5271,CUST-102,2026-02-28,MakeMyTrip,Travel & Commute,UPI,482.06,4.82,Success
+TX-5272,CUST-104,2026-01-13,Apollo Pharmacy,Health & Wellness,UPI,2085.39,20.85,Success
+TX-5273,CUST-147,2026-09-20,Cult.fit,Health & Wellness,UPI,1705.48,17.05,Success
+TX-5274,CUST-122,2026-12-09,Netflix,Bills & Subscriptions,UPI,1398.65,0.0,Failed
+TX-5275,CUST-119,2026-08-28,Cult.fit,Health & Wellness,UPI,2252.41,0.0,Refunded
+TX-5276,CUST-101,2026-10-09,Myntra,Shopping,UPI,7934.36,79.34,Success
+TX-5277,CUST-150,2026-10-08,Netflix,Bills & Subscriptions,Debit Card,1036.6,0.0,Failed
+TX-5278,CUST-145,2026-06-23,Zomato,Food & Dining,UPI,1463.08,14.63,Success
+TX-5279,CUST-102,2026-09-07,Apollo Pharmacy,Health & Wellness,UPI,1076.52,0.0,Failed
+TX-5280,CUST-150,2026-08-21,Flipkart,Shopping,UPI,409.64,4.1,Success
+TX-5281,CUST-130,2026-01-15,IndiGo Airlines,Travel & Commute,Credit Card,5116.03,255.8,Success
+TX-5282,CUST-102,2026-02-19,Cult.fit,Health & Wellness,Credit Card,2910.58,145.53,Success
+TX-5283,CUST-130,2026-06-13,Apollo Pharmacy,Health & Wellness,UPI,1031.22,10.31,Success
+TX-5284,CUST-137,2026-11-13,Netflix,Bills & Subscriptions,UPI,3549.27,35.49,Success
+TX-5285,CUST-135,2026-06-02,Myntra,Shopping,Credit Card,2057.9,102.9,Success
+TX-5286,CUST-131,2026-01-12,Airtel Postpaid,Bills & Subscriptions,UPI,1909.61,19.1,Success
+TX-5287,CUST-105,2026-02-01,Apollo Pharmacy,Health & Wellness,UPI,3640.59,0.0,Refunded
+TX-5288,CUST-123,2026-05-10,Tata Power,Bills & Subscriptions,Credit Card,3752.29,187.61,Success
+TX-5289,CUST-103,2026-02-15,Tata Power,Bills & Subscriptions,Credit Card,4290.88,214.54,Success
+TX-5290,CUST-105,2026-03-21,Starbucks,Food & Dining,Credit Card,990.78,49.54,Success
+TX-5291,CUST-148,2026-05-09,Starbucks,Food & Dining,NetBanking,940.94,9.41,Success
+TX-5292,CUST-125,2026-07-19,Swiggy,Food & Dining,Debit Card,1189.45,11.89,Success
+TX-5293,CUST-125,2026-10-10,Apollo Pharmacy,Health & Wellness,UPI,755.36,7.55,Success
+TX-5294,CUST-111,2026-02-22,Swiggy,Food & Dining,Credit Card,948.3,47.41,Success
+TX-5295,CUST-122,2026-05-20,MakeMyTrip,Travel & Commute,NetBanking,8877.26,0.0,Refunded
+TX-5296,CUST-148,2026-04-21,Amazon India,Shopping,UPI,1900.23,19.0,Success
+TX-5297,CUST-109,2026-04-25,Apollo Pharmacy,Health & Wellness,Credit Card,1781.15,0.0,Failed
+TX-5298,CUST-150,2026-06-17,Flipkart,Shopping,Credit Card,4564.41,228.22,Success
+TX-5299,CUST-124,2026-08-15,Tata Power,Bills & Subscriptions,Credit Card,389.04,19.45,Success
+TX-5300,CUST-113,2026-06-12,Uber India,Travel & Commute,Debit Card,6859.57,68.6,Success
+TX-5006,CUST-115,2026-04-08,Zomato,Food & Dining,Debit Card,512.9,5.13,Success
+TX-5020,CUST-131,2026-07-27,Flipkart,Shopping,NetBanking,9290.23,92.9,Success
+TX-5043,CUST-139,2026-05-25,Cult.fit,Health & Wellness,UPI,4297.6,42.98,Success
+TX-5089,CUST-132,2026-01-16,Tata Power,Bills & Subscriptions,Credit Card,4431.76,221.59,Success
