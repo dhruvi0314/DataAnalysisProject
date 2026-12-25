@@ -1,47 +1,47 @@
-# 🚚 Delivery Analysis Dashboard
+# Delivery Analysis Dashboard
 
-## 📌 Project Overview
+## Project Overview
 The Delivery Analysis Dashboard is a Power BI project designed to analyze delivery-related data and present meaningful insights through interactive data visualizations.
 
 The project focuses on understanding delivery performance and making data easier to analyze using business intelligence techniques.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 - Microsoft Power BI
 - Power Query
 - DAX (Data Analysis Expressions)
 - Data Visualization
 - Data Cleaning & Transformation
 
-## 🎯 Project Objectives
+## Project Objectives
 - Analyze delivery-related data.
 - Understand delivery performance.
 - Identify important business trends.
 - Present insights through interactive dashboards.
 - Support data-driven business decisions.
 
-## 📊 Dashboard Features
+# Dashboard Features
 - Interactive dashboard visualizations.
 - Data analysis and performance reporting.
 - Graphical representation of delivery-related insights.
 - Business performance monitoring.
 
-## 📁 Project Files
+##  Project Files
 - `DeliveryAnalaysis.pbip` – Power BI Project file.
 - `DeliveryAnalaysis.Report/` – Power BI report folder.
 
-## ⚙️ How to Open the Project
+##  How to Open the Project
 1. Download or clone this repository.
 2. Make sure the complete Power BI project files and folders are available.
 3. Open `DeliveryAnalaysis.pbip` using Microsoft Power BI Desktop.
 4. Explore the dashboard and its visualizations.
 
-## 💡 Skills Demonstrated
+##  Skills Demonstrated
 - Data Analysis
 - Data Visualization
 - Power BI Dashboard Development
 - Data Transformation
 - Business Intelligence
 
-## 👩‍💻 Author
+##  Author
 **Dhruvi Darji**
 
