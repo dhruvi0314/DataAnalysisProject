@@ -1,0 +1,96 @@
+# FinTech Data Analysis Using MySQL
+
+## Project Overview
+This project focuses on analyzing FinTech customer and transaction data using MySQL. It uses SQL queries to extract meaningful business insights, analyze customer spending patterns, monitor transaction performance and evaluate revenue.
+
+##  Tools & Technologies
+- MySQL
+- MySQL Workbench
+- SQL
+
+##  Project Objectives
+- Perform data quality checks.
+- Analyze successful transaction revenue.
+- Identify city-wise customer spending.
+- Evaluate membership tier performance.
+- Analyze payment mode failure rates.
+- Identify top spending customers.
+- Track monthly revenue trends.
+- Find top merchants in each category.
+
+## SQL Queries Covered
+
+### 1. Duplicate Check
+Identify duplicate transaction IDs for data quality auditing.
+
+### 2. Revenue & Cashback Analysis
+Calculate:
+- Total successful transactions
+- Total successful revenue
+- Total cashback given
+
+### 3. City-wise Successful Spending
+Analyze total orders and spending across different cities using INNER JOIN.
+
+### 4. Membership Tier Performance
+Compare membership tiers based on:
+- Total transactions
+- Average transaction value
+- Total cashback
+
+### 5. Payment Mode Failure Rate
+Calculate payment failure percentages using CASE WHEN.
+
+### 6. Top 5 Spending Customers
+Identify the five customers with the highest successful transaction spending.
+
+### 7. Monthly Revenue Trend
+Analyze monthly successful revenue using DATE_FORMAT().
+
+### 8. Top 2 Merchants per Category
+Identify the top two merchants in each category using:
+- Common Table Expression (CTE)
+- DENSE_RANK() Window Function
+
+##  SQL Concepts Used
+- SELECT
+- WHERE
+- GROUP BY
+- ORDER BY
+- HAVING
+- COUNT()
+- SUM()
+- AVG()
+- ROUND()
+- INNER JOIN
+- CASE WHEN
+- LIMIT
+- DATE_FORMAT()
+- Common Table Expression (CTE)
+- DENSE_RANK()
+
+##  How to Run the Project
+
+1. Install MySQL Workbench.
+2. Open your MySQL connection.
+3. Create or select the required database.
+4. Make sure the following tables exist:
+   - fintech_customers
+   - fintech_transactions
+5. Open `mysqlporj.sql`.
+6. Execute the SQL queries one by one.
+
+##  Project File
+- `mysqlporj.sql` – Contains 8 SQL queries for FinTech business analysis.
+
+## Skills Demonstrated
+- SQL Data Analysis
+- Data Aggregation
+- Data Quality Auditing
+- Relational Database Joins
+- Business Intelligence
+- Window Functions
+- Customer Analytics
+
+##  Author
+**Dhruvi Darji**
